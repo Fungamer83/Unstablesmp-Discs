@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Unstable SMP Music Discs BP",
+    "description": "Made by Fungamer83",
+    "uuid": "e8592e42-252a-4019-9e1a-77f859a7a039",
+    "version": [
+      1,
+      2,
+      2
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      40
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "103f235f-68de-416f-9bb5-eb6893232322",
+      "version": [
+        1,
+        2,
+        2
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "7a5fdc41-114a-4112-ba51-6ac90c0b8099",
+      "version": [
+        1,
+        2,
+        2
+      ]
+    }
+  ]
+}
