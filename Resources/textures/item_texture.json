@@ -1,0 +1,24 @@
+{
+  "resource_pack_name": "unstable_discs",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "unstable_wembuu_disc": {
+      "textures": "textures/items/wembuu_disc"
+    },
+    "unstable_theobaldthebird_disc": {
+      "textures": "textures/items/theobaldthebird_disc"
+    },
+    "unstable_the_director_disc": {
+      "textures": "textures/items/the_director_disc"
+    },
+    "unstable_flamefrag_disc": {
+      "textures": "textures/items/flamefrag_disc"
+    },
+    "unstable_spokeishere_disc": {
+      "textures": "textures/items/spokeishere_disc"
+    },
+    "unstable_parrotx2_disc": {
+      "textures": "textures/items/parrotx2_disc"
+    }
+  }
+}
