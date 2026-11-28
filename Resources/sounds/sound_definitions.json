@@ -1,0 +1,71 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "ambient.tame": {
+      "category": "record",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/music/wembuu",
+          "stream": true,
+          "volume": 1.0
+        }
+      ]
+    },
+    "ambient.worried": {
+      "category": "record",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/music/theobaldthebird",
+          "stream": true,
+          "volume": 1.0
+        }
+      ]
+    },
+    "ambient.aggressive": {
+      "category": "record",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/music/the_director",
+          "stream": true,
+          "volume": 1.0
+        }
+      ]
+    },
+    "ambient.screamer": {
+      "category": "record",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/music/flamefrag",
+          "stream": true,
+          "volume": 1.0
+        }
+      ]
+    },
+    "ambient.baby": {
+      "category": "record",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/music/spokeishere",
+          "stream": true,
+          "volume": 1.0
+        }
+      ]
+    },
+    "ambient.in.water": {
+      "category": "record",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/music/parrotx2",
+          "stream": true,
+          "volume": 1.0
+        }
+      ]
+    }
+  }
+}
