@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "unstable:theobaldthebird_disc",
+      "menu_category": {
+        "category": "items",
+        "group": "itemGroup.name.musicDisc"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "unstable_theobaldthebird_disc"
+        }
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:display_name": {
+        "value": "item.unstable:theobaldthebird_disc.name"
+      },
+      "minecraft:record": {
+        "sound_event": "ambient.worried",
+        "duration": 134,
+        "comparator_signal": 1
+      },
+      "minecraft:tags": {
+        "tags": [
+          "minecraft:music_disc"
+        ]
+      }
+    }
+  }
+}
